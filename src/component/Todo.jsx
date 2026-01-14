@@ -45,8 +45,10 @@ const Todo = () => {
       })
     }
   return (
-
-<Card className="w-50 position-absolute top-50 start-50 translate-middle"> 
+  <div className="container py-4">
+    <div className="row justify-content-center">
+      <div className="col-12 col-md-8 col-lg-6">
+<Card> 
  {/* className="p-2 bg-light border" */}
   <Card.Body className="m-3">
     <Card.Title className="mb-5 fs-3 fw-bolder text-start">To-Do List</Card.Title>
@@ -71,6 +73,9 @@ const Todo = () => {
 
     </Card.Body>
     </Card> 
+      </div>
+    </div>
+  </div>
 
   )
 };
